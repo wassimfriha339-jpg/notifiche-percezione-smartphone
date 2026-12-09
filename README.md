@@ -1,4 +1,4 @@
-# notifiche-percezione-smartphone
+
 # Notifiche e suoni dello smartphone: perché alcuni avvisi vengono ignorati e altri stressano
 
 Progetto individuale per il corso **Principi e modelli della percezione** — Università degli Studi di Milano.  
