@@ -18,7 +18,7 @@ sns.set_theme(style="whitegrid")
 
 def main():
     os.makedirs("outputs", exist_ok=True)
-    pd.read_csv("data/random_smartphone_usage_dataset.csv")
+    df = pd.read_csv("data/random_smartphone_usage_dataset.csv")
 
     print("=== 1. PANORAMICA DATASET ===")
     print(f"Numero campioni: {len(df)} | Numero variabili: {df.shape[1]}")
